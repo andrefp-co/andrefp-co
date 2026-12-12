@@ -4,6 +4,8 @@ Flight-critical electronics, end to end: the power stage and the mixed-signal bo
 
 <img src="assets/telemetry.svg" width="100%" alt="Attitude telemetry: roll, pitch and yaw rate scrolling past.">
 
+**Explore the code** &nbsp; [Aircraft sensor assurance](https://github.com/SWORT-Aerospace/csia-trust-layer) · [EV motor control](https://github.com/SWORT-Aerospace/sem-motor-controller) · [Try the MATLAB example](https://github.com/andrefp-co/RollingResistance-Simulations#try-the-model-without-downloading-logs) · [Run the browser terminal](https://github.com/andrefp-co/tosx#run-it)
+
 ### Measured
 
 | | |
