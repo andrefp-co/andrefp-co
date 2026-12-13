@@ -4,7 +4,7 @@ Flight-critical electronics, end to end: the power stage and the mixed-signal bo
 
 <img src="assets/telemetry.svg" width="100%" alt="Attitude telemetry: roll, pitch and yaw rate scrolling past.">
 
-**Explore the code** &nbsp; [Aircraft sensor assurance](https://github.com/SWORT-Aerospace/csia-trust-layer) · [EV motor control](https://github.com/SWORT-Aerospace/sem-motor-controller) · [Try the MATLAB example](https://github.com/andrefp-co/RollingResistance-Simulations#try-the-model-without-downloading-logs) · [Run the browser terminal](https://github.com/andrefp-co/tosx#run-it)
+**Explore the code** &nbsp; [Replay a flight log](https://andrefp-co.github.io/flighttrace/) · [Aircraft sensor assurance](https://github.com/SWORT-Aerospace/csia-trust-layer) · [EV motor control](https://github.com/SWORT-Aerospace/sem-motor-controller) · [Try the MATLAB example](https://github.com/andrefp-co/RollingResistance-Simulations#try-the-model-without-downloading-logs) · [Run the browser terminal](https://github.com/andrefp-co/tosx#run-it)
 
 ### Measured
 
@@ -23,6 +23,7 @@ Flight-critical electronics, end to end: the power stage and the mixed-signal bo
 |---|---|
 | **[csia-trust-layer](https://github.com/SWORT-Aerospace/csia-trust-layer)** | Runtime sensor assurance for autonomous aircraft. Sensors are nodes in a trust graph (8 nodes, 11 physical-relationship edges), each carrying a recursive Bayesian trust belief with adaptive forgetting; faults come out as a probability over causes, such as *89% GPS fault, 11% nominal*. The Python runtime takes about 140 µs a tick, 0.35% of its 40 ms budget, and the zero-allocation C core is parity-pinned to it at 1e-12. |
 | **[sem-motor-controller](https://github.com/SWORT-Aerospace/sem-motor-controller)** | Motor control for a battery-electric Shell Eco-marathon vehicle. Every torque request passes the control contract (hardware shutdown, inhibits, hard ceilings, supervisory envelopes, comfort slew); an offline dynamic-programming optimizer plans the energy strategy; CAN codecs are generated for C and Python and checked against golden vectors. Portable C11 core, verified in host co-simulation. |
+| **[FlightTrace](https://github.com/andrefp-co/flighttrace)** | [Open the live demo](https://andrefp-co.github.io/flighttrace/) to replay a PX4 ULog or CSV, compare telemetry against the ground track, and export a selected interval. Logs stay in the browser. |
 | **[RollingResistance-Simulations](https://github.com/andrefp-co/RollingResistance-Simulations)** | Rolling resistance of the Eco-marathon car, recovered from coast-down accelerometer and position logs in MATLAB, hub-only runs against motor-installed runs. |
 | **[tosx](https://github.com/andrefp-co/tosx)** | A terminal-style operating system in the browser: boot log, login and a working shell, in plain HTML, CSS and JavaScript. |
 
