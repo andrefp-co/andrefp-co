@@ -1,6 +1,6 @@
 <a href="https://andres.swort.net"><img src="assets/header.svg" width="100%" alt="Andres Peña. Embedded systems, avionics and electromechanical engineering. 1 kHz control loops under 50 µs jitter, 1,000 HIL hours with zero unexpected resets, 100 flight controllers built at 97% first pass. Technical Lead, SWORT Aerospace, Washington, DC."></a>
 
-Flight-critical electronics, end to end: the power stage and the mixed-signal board, the firmware that closes a 1 kHz loop on it, the Bayesian logic that decides which sensors the aircraft should believe, and the fixtures that take the design to 100 built units at 97% first-pass acceptance. Technical Lead at [SWORT Aerospace](https://www.swort.net), while studying electrical engineering at Montgomery College.
+Flight-critical electronics, end to end: the power stage and the mixed-signal board, the firmware that closes a 1 kHz loop on it, the Bayesian logic that decides which sensors the aircraft should believe, and the fixtures that take the design to 100 built units at 97% first-pass acceptance. Technical Lead at [SWORT Aerospace](https://www.swort.net). Non-traditional engineer.
 
 <img src="assets/telemetry.svg" width="100%" alt="Attitude telemetry: roll, pitch and yaw rate scrolling past.">
 
